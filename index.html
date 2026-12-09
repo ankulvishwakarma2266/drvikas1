@@ -1,232 +1,318 @@
-<div class="nifty-page">
-  <style>
-    .nifty-page {
-      font-family: Arial, Helvetica, sans-serif;
-      background: #f7f8fd;
-      color: #171725;
-      padding: 0 18px 35px;
-      text-align: center;
-      box-sizing: border-box;
-      width: 100%;
-      overflow: hidden;
-    }
-    .nifty-page * { box-sizing: border-box; }
-    .nifty-page .profile {
-      width: 150px;
-      height: 150px;
-      border-radius: 50%;
-      border: 5px solid white;
-      background: #e8e9ee;
-      margin: -35px auto 12px;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 42px;
-      box-shadow: 0 4px 15px #00000012;
-    }
-    .nifty-page h1 {
-      font-size: 32px;
-      margin: 10px 0 3px;
-      font-weight: 800;
-      letter-spacing: -1px;
-    }
-    .nifty-page .tagline {
-      color: #0878ed;
-      font-size: 19px;
-      font-weight: 700;
-      margin: 0 0 22px;
-    }
-    .nifty-page .stars {
-      color: #ff9700;
-      font-size: 34px;
-      letter-spacing: -2px;
-      line-height: 1.2;
-    }
-    .nifty-page .rating {
-      color: #777;
-      font-size: 17px;
-      font-weight: 700;
-      margin: 5px 0 27px;
-    }
-    .nifty-page .telegram-btn {
-      display: flex;
-      justify-content: center;
-      align-items: center;
-      width: 100%;
-      min-height: 94px;
-      padding: 20px 12px;
-      background: linear-gradient(110deg,#0865f5,#0750d9);
-      color: #fff !important;
-      text-decoration: none !important;
-      border-radius: 19px;
-      box-shadow: 0 8px 19px #0760ef35;
-      font-size: 22px;
-      font-weight: 700;
-      margin: 0 0 25px;
-    }
-    .nifty-page .telegram-btn:hover {
-      background: #064bc9;
-    }
-    .nifty-page .stats {
-      display: grid;
-      grid-template-columns: repeat(3,minmax(0,1fr));
-      gap: 12px;
-      margin-bottom: 25px;
-    }
-    .nifty-page .stat {
-      background: white;
-      border-radius: 22px;
-      padding: 18px 4px;
-      box-shadow: 0 5px 16px #00000008;
-    }
-    .nifty-page .stat strong {
-      display: block;
-      color: #0878ed;
-      font-size: 29px;
-      margin-bottom: 4px;
-    }
-    .nifty-page .stat span {
-      font-size: 16px;
-      font-weight: 700;
-    }
-    .nifty-page .main-heading {
-      font-size: 25px;
-      line-height: 1.5;
-      font-weight: 700;
-      margin: 20px 0 10px;
-    }
-    .nifty-page .blue { color: #0878ed; }
-    .nifty-page .subheading {
-      color: #777;
-      font-size: 18px;
-      font-weight: 600;
-      line-height: 1.5;
-      margin: 12px 0 22px;
-    }
-    .nifty-page .limited {
-      background: #fff0d9;
-      color: #e65c00;
-      border-radius: 35px;
-      padding: 17px 8px;
-      font-size: 18px;
-      font-weight: 700;
-      margin: 0 0 23px;
-    }
-    .nifty-page .feature {
-      background: #fff;
-      border-radius: 20px;
-      padding: 23px 17px;
-      margin-bottom: 13px;
-      display: flex;
-      align-items: center;
-      gap: 16px;
-      text-align: left;
-      font-size: 19px;
-      font-weight: 700;
-      box-shadow: 0 5px 15px #00000008;
-    }
-    .nifty-page .feature-icon {
-      font-size: 31px;
-      flex-shrink: 0;
-    }
-    .nifty-page .bottom-btn { margin-top: 24px; }
-    .nifty-page .disclaimer {
-      color: #999;
-      font-size: 14px;
-      line-height: 1.6;
-      margin: 24px 0 38px;
-    }
-    .nifty-page .footer {
-      border-top: 2px solid #e5e5e9;
-      padding-top: 24px;
-      color: #888;
-      font-size: 17px;
-      font-weight: 700;
-    }
-    .nifty-page .footer span { color: #0878ed; }
-    @media(max-width:380px) {
-      .nifty-page { padding-left: 12px; padding-right: 12px; }
-      .nifty-page h1 { font-size: 27px; }
-      .nifty-page .tagline { font-size: 16px; }
-      .nifty-page .stats { gap: 7px; }
-      .nifty-page .stat strong { font-size: 24px; }
-      .nifty-page .stat span { font-size: 13px; }
-      .nifty-page .telegram-btn { font-size: 19px; }
-      .nifty-page .feature { font-size: 16px; }
-    }
-  </style>
-<img class="profile"
-src="https://i.ibb.co/bg64PK7m/vikas-dr-image.jpg"
-alt="Profile">
-  <h1>KING OF NIFTY</h1>
-  <p class="tagline">🏆 India's No.1 Stock Market Channel</p>
+<div id="nifty-page">
 
-  <div class="stars">★★★★★</div>
-  <div class="rating">4.9/5 (2340 Reviews)</div>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800;900&display=swap');
 
-  <a class="telegram-btn"
-     href="https://t.me/+jDg97EyjxAk3OWNl"
-     target="_blank" rel="noopener">
-    Join Free Telegram Channel →
-  </a>
+#nifty-page,
+#nifty-page *{
+  box-sizing:border-box;
+}
 
-  <div class="stats">
-    <div class="stat">
-      <strong>50K+</strong>
-      <span>Members</span>
-    </div>
-    <div class="stat">
-      <strong>5+</strong>
-      <span>Years</span>
-    </div>
-    <div class="stat">
-      <strong>95%</strong>
-      <span>Accuracy</span>
-    </div>
+#nifty-page{
+  width:100%;
+  min-height:100vh;
+  padding:30px 18px 45px;
+  background:#f3f6ff;
+  color:#171725;
+  font-family:'Poppins',Arial,sans-serif;
+  text-align:center;
+  overflow:hidden;
+}
+
+/* ROUND PROFILE IMAGE */
+#nifty-page .profile{
+  width:190px;
+  height:190px;
+  margin:0 auto 22px;
+  border-radius:50%;
+  overflow:hidden;
+  border:7px solid white;
+  box-shadow:0 8px 25px #0002;
+  background:#e8e9ee;
+}
+
+#nifty-page .profile img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:50%;
+}
+
+#nifty-page h1{
+  font-size:42px;
+  font-weight:900;
+  margin:12px 0;
+  line-height:1.3;
+  color:#101c38;
+}
+
+#nifty-page .tagline{
+  color:#0878ed;
+  font-size:23px;
+  font-weight:800;
+  margin-bottom:25px;
+}
+
+#nifty-page .stars{
+  color:#ff9700;
+  font-size:43px;
+  letter-spacing:3px;
+}
+
+#nifty-page .rating{
+  color:#777;
+  font-size:19px;
+  font-weight:700;
+  margin:8px 0 30px;
+}
+
+/* TELEGRAM BUTTON */
+#nifty-page .telegram-btn{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  width:100%;
+  min-height:115px;
+  padding:22px 12px;
+  background:linear-gradient(110deg,#0878ff,#064bc9);
+  color:white!important;
+  text-decoration:none!important;
+  border-radius:22px;
+  font-size:27px;
+  font-weight:900;
+  box-shadow:0 10px 25px #0760ef45;
+  margin:0 0 30px;
+}
+
+#nifty-page .stats{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:14px;
+  margin-bottom:35px;
+}
+
+#nifty-page .stat{
+  background:white;
+  padding:25px 5px;
+  border-radius:22px;
+  box-shadow:0 5px 18px #0000000c;
+}
+
+#nifty-page .stat strong{
+  display:block;
+  font-size:34px;
+  color:#0878ed;
+  font-weight:900;
+}
+
+#nifty-page .stat span{
+  font-size:17px;
+  font-weight:800;
+}
+
+#nifty-page .main-heading{
+  font-size:32px;
+  line-height:1.5;
+  font-weight:900;
+  margin:30px 0 15px;
+}
+
+#nifty-page .blue{
+  color:#0878ed;
+}
+
+#nifty-page .subheading{
+  color:#777;
+  font-size:21px;
+  line-height:1.7;
+  font-weight:600;
+  margin:15px 0 30px;
+}
+
+#nifty-page .limited{
+  background:#fff0d9;
+  color:#e65c00;
+  border-radius:50px;
+  padding:22px 10px;
+  font-size:23px;
+  font-weight:900;
+  margin-bottom:30px;
+}
+
+#nifty-page .feature{
+  background:white;
+  border-radius:22px;
+  padding:28px 20px;
+  margin-bottom:18px;
+  display:flex;
+  align-items:center;
+  gap:20px;
+  text-align:left;
+  font-size:22px;
+  font-weight:800;
+  box-shadow:0 5px 18px #0000000c;
+}
+
+#nifty-page .feature-icon{
+  font-size:42px;
+  flex-shrink:0;
+}
+
+#nifty-page .bottom-btn{
+  margin-top:35px;
+}
+
+#nifty-page .disclaimer{
+  color:#999;
+  font-size:16px;
+  line-height:1.8;
+  margin:30px 0 40px;
+}
+
+#nifty-page .footer{
+  border-top:2px solid #e5e5e9;
+  padding-top:25px;
+  color:#888;
+  font-size:20px;
+  font-weight:800;
+}
+
+#nifty-page .footer span{
+  color:#0878ed;
+}
+
+@media(max-width:480px){
+  #nifty-page{
+    padding:25px 13px 35px;
+  }
+
+  #nifty-page .profile{
+    width:165px;
+    height:165px;
+  }
+
+  #nifty-page h1{
+    font-size:32px;
+  }
+
+  #nifty-page .tagline{
+    font-size:18px;
+  }
+
+  #nifty-page .telegram-btn{
+    min-height:95px;
+    font-size:21px;
+  }
+
+  #nifty-page .stat strong{
+    font-size:25px;
+  }
+
+  #nifty-page .stat span{
+    font-size:13px;
+  }
+
+  #nifty-page .main-heading{
+    font-size:25px;
+  }
+
+  #nifty-page .subheading{
+    font-size:17px;
+  }
+
+  #nifty-page .feature{
+    font-size:17px;
+    padding:23px 14px;
+  }
+
+  #nifty-page .feature-icon{
+    font-size:34px;
+  }
+
+  #nifty-page .limited{
+    font-size:18px;
+  }
+}
+</style>
+
+<!-- PROFILE IMAGE -->
+<div class="profile">
+  <img src="YOUR_IMAGE_URL" alt="King Of Nifty">
+</div>
+
+<h1>KING OF NIFTY</h1>
+
+<p class="tagline">🏆 India's No.1 Stock Market Channel</p>
+
+<div class="stars">★★★★★</div>
+<div class="rating">4.9/5 (2340 Reviews)</div>
+
+<a class="telegram-btn"
+href="https://t.me/YOUR_CHANNEL"
+target="_blank" rel="noopener">
+🚀 JOIN FREE TELEGRAM CHANNEL →
+</a>
+
+<div class="stats">
+  <div class="stat">
+    <strong>50K+</strong>
+    <span>Members</span>
   </div>
 
-  <div class="main-heading">
-    Get <span class="blue">FREE Daily Calls</span><br>
-    for NIFTY, BANKNIFTY &amp; SENSEX
+  <div class="stat">
+    <strong>5+</strong>
+    <span>Years</span>
   </div>
 
-  <p class="subheading">
-    Join thousands of traders getting daily market analysis
-  </p>
-
-  <div class="limited">
-    🔥 Limited FREE Access Available
+  <div class="stat">
+    <strong>95%</strong>
+    <span>Accuracy</span>
   </div>
+</div>
 
-  <div class="feature">
-    <span class="feature-icon">📊</span>
-    <span>Daily Nifty &amp; BankNifty Levels</span>
-  </div>
+<div class="main-heading">
+  Get <span class="blue">FREE Daily Calls</span><br>
+  for NIFTY, BANKNIFTY &amp; SENSEX
+</div>
 
-  <div class="feature">
-    <span class="feature-icon">🎓</span>
-    <span>Educational Market Analysis</span>
-  </div>
+<p class="subheading">
+Join thousands of traders getting daily market analysis.
+</p>
 
-  <div class="feature">
-    <span class="feature-icon">👥</span>
-    <span>50,000+ Subscribers Community</span>
-  </div>
+<div class="limited">
+🔥 Limited FREE Access Available
+</div>
 
-  <a class="telegram-btn bottom-btn"
-     href="https://t.me/+jDg97EyjxAk3OWNl"
-     target="_blank" rel="noopener">
-    Join Free Telegram Channel →
-  </a>
+<div class="feature">
+  <span class="feature-icon">📊</span>
+  <span>Daily Nifty &amp; BankNifty Levels</span>
+</div>
 
-  <div class="disclaimer">
-    <strong>Disclaimer:</strong><br>
-    This channel is for educational purposes only.
-    Trading involves market risk. Please consult your
-    financial advisor before making investment decisions.
-  </div>
+<div class="feature">
+  <span class="feature-icon">🎓</span>
+  <span>Educational Market Analysis</span>
+</div>
 
-  <div class="footer">
-    🔥 Powered by <span>Ankul Ad Agency</span>
-  </div>
+<div class="feature">
+  <span class="feature-icon">👥</span>
+  <span>50,000+ Subscribers Community</span>
+</div>
+
+<a class="telegram-btn bottom-btn"
+href="https://t.me/YOUR_CHANNEL"
+target="_blank" rel="noopener">
+🚀 JOIN FREE TELEGRAM CHANNEL →
+</a>
+
+<div class="disclaimer">
+<strong>Disclaimer:</strong><br>
+This channel is for educational purposes only.
+Trading involves market risk. Please consult your
+financial advisor before making investment decisions.
+</div>
+
+<div class="footer">
+🔥 Powered by <span>ADBUILDAGENCY</span>
+</div>
+
 </div>
